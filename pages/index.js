@@ -7,7 +7,7 @@
 * https://www.senecapolytechnic.ca/about/policies/academic-integrity-policy.html
 *
 * Name: Jalen Martin         Student ID: 188557235         Date: November 27, 2026
-*
+* Vercel App Link: https://book-app-a3.vercel.app
 ********************************************************************************/
 
 import { useRouter } from 'next/router';
